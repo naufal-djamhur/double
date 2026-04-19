@@ -1,0 +1,31 @@
+fastapi>=0.136.0
+uvicorn[standard]>=0.44.0
+sqlalchemy[asyncio]>=2.0.35
+aiosqlite>=0.20.0
+alembic>=1.13.3
+pydantic>=2.12.0
+pydantic-settings>=2.5.0
+openai>=2.0.0
+camoufox[geoip]>=0.4.11
+playwright>=1.47.0
+httpx>=0.28.0
+structlog>=24.4.0
+python-dotenv>=1.0.0
+browserforge>=1.0.0
+curl_cffi>=0.7.0
+
+# Browser Use — LLM-driven browser automation
+browser-use>=0.12.0
+langchain-ollama>=1.0.0
+
+# File uploads
+python-multipart>=0.0.9
+
+# Research skill
+trafilatura>=1.12.0
+
+# Document processing
+pymupdf>=1.24.0
+python-docx>=1.1.0
+
+ddgs>=9.14.0

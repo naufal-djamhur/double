@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(uv venv *)",
+      "Bash(uv pip *)",
+      "Bash(.venv/Scripts/playwright install *)",
+      "Bash(.venv/Scripts/camoufox fetch *)",
+      "Bash(.venv/Scripts/python -c \"from backend.agents.pm_agent import PMAgent; print\\('OK'\\)\")",
+      "Bash(node_modules/.bin/tsc --noEmits)",
+      "Bash(python *)",
+      "Bash(pip check *)",
+      "Bash(pip show *)",
+      "Bash(xargs grep *)",
+      "Bash(npx tsc *)",
+      "Bash(grep -E \"\\\\.py$\")"
+    ]
+  }
+}
